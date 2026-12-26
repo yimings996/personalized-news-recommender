@@ -1,0 +1,8 @@
+numpy
+pandas
+torch
+sentence-transformers
+scikit-learn
+scipy>=1.9
+matplotlib
+jupyterlab

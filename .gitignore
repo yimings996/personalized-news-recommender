@@ -1,0 +1,10 @@
+mind_small/
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+*.csv
+*.zip
+*.npy
+.DS_Store
+.env
+data/
